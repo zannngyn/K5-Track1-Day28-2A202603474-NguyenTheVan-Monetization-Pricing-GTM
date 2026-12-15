@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Thế Văn
+- Mã học viên: 2A202603474
+- Lớp: K5-Track1 (L3A)
+- Bài đã chọn: C · VPOST (Trợ lý AI trực soạn và kiểm tra giá, tồn kho bài đăng Fanpage cho shop thời trang; nối tiếp Day 21–24 và Day 27)
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ shop thời trang trả từ túi nhân sự (so với 3.000.000đ/tháng lương CTV) theo mức dùng **700đ/bài VIẾT hoàn thành** được duyệt hẹn giờ (`169.172đ/tháng` bình quân).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — mỗi bài hoàn thành tốn **171đ** (đủ 4 lớp, chia cho `242` bài xong trên `282` bài thử), giá bán **700đ** (thực thu `525đ` sau chia Pancake, vẫn trên giá sàn `512đ`) cho biên lãi gộp **67,5%** sau chia và ngưỡng sống còn containment **69,7%** sau chia (thấp hơn eval `85,7%` trên `28` ca).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp lúc `21h30` qua tiện ích nhúng **Partner-led trên Pancake POS** (giữ biên **67,5%** sau chia 25%, tránh tự đi bán lỗ `0,5×` và ads CAC `700k` của Day 24–27), thuyết phục chủ shop bằng bộ lọc chống sai giá `T1–T5`, `HITL Cao` duyệt trước 4 giờ, không huấn luyện dữ liệu và xuất CSV/JSON 1-click.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,11 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: AI đóng vai người đọc lạ (đọc độc lập chỉ `ONE-PAGER.md` trong 2 phút; cần đối chiếu thêm với bạn cùng lớp trước giờ nộp)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Mã hiệu `T1–T5`, `CF1–CF5`, `L1/L2`, `O3`, `G1/G2`, `CS9` là gì? (và bản đầu dài 651 chữ) | Thay toàn bộ ký hiệu nội bộ bằng tiếng Việt plain-text ("kiểm tra trước/sau viết", "lỗi sai giá/tồn kho", "duyệt tay"), rút gọn trang xuống dưới 450 chữ. |
+| Tử số chi phí mỗi tháng của `171đ/bài` là bao nhiêu, và mã thiếu dữ liệu (`ĐÁNH DẤU`) có bị thu 600đ không? | Bổ sung rõ phép chia `41.260 đ ÷ 242 bài xong` và ghi rõ "không thu phí mã thiếu dữ liệu" ở mục Phạm vi. |
+| `Ngân sách CAC 1.244.936đ` có khác `ngưỡng hoà vốn 360.582đ` và `Gấp 0,4 lần` thế nào? | Làm rõ `1.244.936 đ` là ngân sách CAC 12 tháng trước chia (`810.044 đ` sau chia đối tác), vẫn thua `0,4×` chi phí `3.000.000 đ` người đi bán trực tiếp; bổ sung ngưỡng sống còn sau chia đối tác `81,3%`. |
